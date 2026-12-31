@@ -1,6 +1,9 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "GARASI ROKET",
+  "packageName": "com.garasiroket.aplikasiku",
+  "orientation": "landscape",
+  "permissions": [
+    "vibrate",
+    "wake_lock"
+  ]
 }
